@@ -1,8 +1,8 @@
 # Overview
 
-Fair Breeze was developed using Spring Boot as back-end framework in order to a deliver responsive, lightweight and expandable application. See list below for detailed information of technologies used:
+The back-end technologies Fair Breeze was developed with were chosen in order to a deliver responsive, lightweight, and expandable application. Below is a comprehensive list of the individual technologies that were used to this end.
 
-**PostgreSQL:**
+## PostgreSQL
 PostgreSQL is a general purpose and object-relational database management system, the most advanced open source database system.
 PostgreSQL is the first database management system that implements multi-version concurrency control (MVCC) feature, even before Oracle. The MVCC feature is known as snapshot isolation in Oracle.
 
@@ -10,11 +10,11 @@ PostgreSQL is a general-purpose object-relational database management system. It
 
 PostgreSQL is designed to be extensible. In PostgreSQL, you can define your own data types, index types, functional languages, etc. If you don’t like any part of the system, you can always develop a custom plugin to enhance it to meet your requirements e.g., adding a new optimizer.
  
-**Hibernate:**
+## Hibernate
  Hibernate is a high-performance Object/Relational persistence and query service, which is licensed under the open source GNU Lesser General Public License (LGPL).
  Hibernate not only takes care of the mapping from Java classes to database tables (and from Java data types to SQL data types), but also provides data query and retrieval facilities.
 
-**Spring Boot:**
+## Spring Boot
 Spring Boot is an open source Java-based framework used to create a micro Service. It is developed by Pivotal Team and is used to build stand-alone and production ready spring applications.
 Spring Boot is an opinionated, convention-over-configuration focused addition to the Spring platform – highly useful to get started with minimum effort and create stand-alone, production-grade applications.
 features:
@@ -25,8 +25,9 @@ features:
 * Provide production-ready features such as metrics, health checks and externalized configuration
 * Absolutely no code generation and no requirement for XML configuration
 
-**Java:**
+## Java
 
-**Maven:**
-Apache Maven is a build automation tool for Java projects that is powerful and easy to use .
-**Sprint Tools Suite:**
+## Maven
+Apache Maven is a build automation tool for Java projects that is powerful and easy to use.
+
+## Sprint Tools Suite
