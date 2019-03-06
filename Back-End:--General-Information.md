@@ -1,6 +1,6 @@
 # Overview
 
-The back-end technologies Fair Breeze was developed with were chosen in order to a deliver responsive, lightweight, and expandable application. Below is a comprehensive list of the individual technologies that were used to this end.
+The back-end technologies Fair Breeze was developed with were chosen in order to a deliver responsive, lightweight, and expandable application. Below is a comprehensive list of the individual technologies that were used to this end. The architecture section contains diagrams to assist in visualizing how they all work together.
 
 # Technologies
 
