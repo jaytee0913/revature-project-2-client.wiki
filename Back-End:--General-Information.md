@@ -14,11 +14,14 @@ PostgreSQL is designed to be extensible. In PostgreSQL, you can define your own 
  
 ## Hibernate
  Hibernate is a high-performance Object/Relational persistence and query service, which is licensed under the open source GNU Lesser General Public License (LGPL).
+
  Hibernate not only takes care of the mapping from Java classes to database tables (and from Java data types to SQL data types), but also provides data query and retrieval facilities.
 
 ## Spring Boot
 Spring Boot is an open source Java-based framework used to create a Microservice. It is developed by Pivotal Team and is used to build stand-alone and production ready spring applications.
+
 Spring Boot is an opinionated, convention-over-configuration focused addition to the Spring platform – highly useful to get started with minimum effort and create stand-alone, production-grade applications.
+
 features:
 * Create stand-alone Spring applications
 * Embed Tomcat, Jetty or Undertow directly (no need to deploy WAR files)
@@ -30,8 +33,15 @@ features:
 ## Java
 
 ## Maven
-Apache Maven is a build automation tool for Java projects that is powerful and easy to use.
+Maven is a project management and comprehension tool that provides developers a complete build lifecycle framework. Development team can automate the project's build infrastructure in almost no time as Maven uses a standard directory layout and a default build lifecycle.
+
+In case of multiple development teams environment, Maven can set-up the way to work as per standards in a very short time. As most of the project setups are simple and reusable, Maven makes life of developer easy while creating reports, checks, build and testing automation setups.
 
 ## Sprint Tools Suite
+The Spring Tool Suite™ (STS) provides the best Eclipse-powered development environment for building Spring-powered enterprise applications. STS supplies tools for all of the latest enterprise Java and Spring, and comes on top of the latest Eclipse releases.
+
+Included with STS is the developer edition of Pivotal tc Server, the drop-in replacement for Apache Tomcat that’s optimized for Spring. With its Spring Insight console, tc Server Developer Edition provides a graphical real-time view of application performance metrics that lets developers identify and diagnose problems from their desktops.
+
+STS supports application targeting to local, virtual and cloud-based servers. It is freely available for development and internal business operations use with no time limits.
 
 # Architecture
