@@ -26,5 +26,15 @@ Companies using FB will enjoy the following features: <br>
 
 
 
+***
+
+## Contributors
+* Courtney -- cjw2833
+* Jeromy -- jaytee0913
+* Matthew -- mkizh090
+* Thiago -- ThiagoM728
+* Tyler -- tw1235
+ 
+
 
 
