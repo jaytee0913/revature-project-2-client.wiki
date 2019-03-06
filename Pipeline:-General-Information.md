@@ -1,16 +1,18 @@
-Fair Breeze was developed using AWS(EC2) platform in order to a deliver responsive, lightweight and expandable application. See list below for detailed information of technologies used:
+# Overview
 
-AWS/EC2:
+The DevOps technologies used to develop Fair Breeze were chosen so that the deployment of the application itself and the communication between the client side and server side were made as lightweight and quick as possible. The ability to scale this project was our primary motivator in many of our technological decisions; below is a list of the technologies used and a description of each.
 
-Github:
+## AWS/EC2
 
-Jenkins:
+## GitHub
 
-Tomcat:
+## Jenkins
 
-Maven:
+## Tomcat
 
-Webhooks:
+## Maven
 
-Mockito:
+## Webhooks
+
+## Mockito
 
