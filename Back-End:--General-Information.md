@@ -30,7 +30,8 @@ features:
 * Provide production-ready features such as metrics, health checks and externalized configuration
 * Absolutely no code generation and no requirement for XML configuration
 
-## Java
+## Java EE
+Java Platform, Enterprise Edition (Java EE) is the standard in community-driven enterprise software. Java EE is developed using the Java Community Process, with contributions from industry experts, commercial and open source organizations, Java User Groups, and countless individuals. Each release integrates new features that align with industry needs, improves application portability, and increases developer productivity.
 
 ## Maven
 Maven is a project management and comprehension tool that provides developers a complete build lifecycle framework. Development team can automate the project's build infrastructure in almost no time as Maven uses a standard directory layout and a default build lifecycle.
