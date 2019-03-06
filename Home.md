@@ -4,7 +4,7 @@ In this wiki, we include additional information related to the Fair Breeze Caree
 <br>
 <br>
 The contents of this wiki are as follows.
-* [Back End:  General Information](https://github.com/jaytee0913/revature-project-2-client/wiki/Back-End:--General-Information) -- In addition to the architecture of the server-side of Fair Breeze, this section is a general exposition of the technologies used in the creation of the back end of this project.
+* [Back End:  General Information](https://github.com/jaytee0913/revature-project-2-client/wiki/Back-End:--General-Information) -- In addition to the architecture of the server side of Fair Breeze, this section is a general exposition of the technologies used in the creation of the back end of this project.
 * [Front End:  General Information](https://github.com/jaytee0913/revature-project-2-client/wiki/Front-End:-General-Information) -- This section provides a list and description of the technologies used in developing the client side of this project, as well as the architecture thereof.
 * [Pipeline:  General Information](https://github.com/jaytee0913/revature-project-2-client/wiki/Pipeline:-General-Information) -- This page is an overview of the architecture of the development operations pipeline and the technologies used to facilitate the communication between the front end and back end components of Fair Breeze.
 * [Project Requirements](https://github.com/jaytee0913/revature-project-2-client/wiki/Project-Requirements) -- This is simply a list and brief explanation of the imposed project requirements.
