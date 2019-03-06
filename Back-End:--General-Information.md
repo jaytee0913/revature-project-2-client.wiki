@@ -17,7 +17,7 @@ PostgreSQL is designed to be extensible. In PostgreSQL, you can define your own 
  Hibernate not only takes care of the mapping from Java classes to database tables (and from Java data types to SQL data types), but also provides data query and retrieval facilities.
 
 ## Spring Boot
-Spring Boot is an open source Java-based framework used to create a micro Service. It is developed by Pivotal Team and is used to build stand-alone and production ready spring applications.
+Spring Boot is an open source Java-based framework used to create a Microservice. It is developed by Pivotal Team and is used to build stand-alone and production ready spring applications.
 Spring Boot is an opinionated, convention-over-configuration focused addition to the Spring platform – highly useful to get started with minimum effort and create stand-alone, production-grade applications.
 features:
 * Create stand-alone Spring applications
