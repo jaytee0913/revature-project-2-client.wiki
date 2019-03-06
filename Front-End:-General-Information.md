@@ -1,15 +1,16 @@
-Fair Breeze was developed using Angular as the front end framework in order to deliver responsive, lightweight and expandable single page web application.
-See list below for detailed information of technologies used:
+# Overview
 
-Angular:
+The front end technologies used in this project were chosen so as to deliver a responsive, lightweight, and expandable single page web application. Each section below provides more information on each technology used, and contains both a general description of what the particular technology does as well as how it was used in the development of the Fair Breeze Career Fair Facilitator.
 
-JavaScript/TypeScript:
+## Angular
 
-Node.JS:
+## JavaScript/TypeScript
 
-HTML5:
+## Node.JS
 
-CSS3:
+## HTML5
 
-Bootstrap:
+## CSS3
+
+## Bootstrap
 
