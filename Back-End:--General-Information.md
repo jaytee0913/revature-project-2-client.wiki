@@ -1,13 +1,15 @@
-Fair Breeze was developed using Spring Boot as back-end framework in order to a deliver responsive, lightweight and expandable application. See list below for detailed information of technologies used:
+# Overview
 
-PostgreSQL:
+Fair Breeze was developed using Spring Boot as a back-end framework in order to a deliver responsive, lightweight, and expandable application. See the list below for detailed information of technologies used.
 
-Hibernate:
+## PostgreSQL
 
-Spring Boot:
+## Hibernate
 
-Java:
+## Spring Boot
 
-Maven:
+## Java
 
-Sprint Tools Suite:
+## Maven
+
+## Sprint Tools Suite:
