@@ -2,6 +2,8 @@
 
 The back-end technologies Fair Breeze was developed with were chosen in order to a deliver responsive, lightweight, and expandable application. Below is a comprehensive list of the individual technologies that were used to this end.
 
+#Technologies
+
 ## PostgreSQL
 PostgreSQL is a general purpose and object-relational database management system, the most advanced open source database system.
 PostgreSQL is the first database management system that implements multi-version concurrency control (MVCC) feature, even before Oracle. The MVCC feature is known as snapshot isolation in Oracle.
@@ -31,3 +33,5 @@ features:
 Apache Maven is a build automation tool for Java projects that is powerful and easy to use.
 
 ## Sprint Tools Suite
+
+# Architecture
