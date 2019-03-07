@@ -23,3 +23,19 @@ For styling, we used CSS as it interacts well with elements of the document obje
 Bootstrap is another web-based front-end framework that provides an extensive resource for HTML and CSS style templates. Common types of forms, content containers, and buttons make it an invaluable resource for any client application.
 
 # Architecture
+
+## Student Activity Diagram
+The following diagram represents the different activities a student user can take as they navigate through Fair Breeze's website. The key is as follows:
+* Rectangles -- Pages
+* Ovals -- Buttons
+* Diamonds -- Tabs within pages
+
+![Imgur](https://i.imgur.com/QvMHnZl.png)
+
+## Company Activity Diagram
+The following diagram represents the different activities a company user can take as they navigate through Fair Breeze's website. The key is the same as above, but we reiterate it here for convenience:
+* Rectangles -- Pages
+* Ovals -- Buttons
+* Diamonds -- Tabs within pages
+
+![Imgur](https://i.imgur.com/Pxb2X6t.png)
