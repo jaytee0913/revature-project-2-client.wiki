@@ -46,3 +46,27 @@ Included with STS is the developer edition of Pivotal tc Server, the drop-in rep
 STS supports application targeting to local, virtual and cloud-based servers. It is freely available for development and internal business operations use with no time limits.
 
 # Architecture
+
+## Spring MVC Architecture
+The following is a diagram of the Spring MVC Architecture, which explains the back-end architecture implemented to create Fair Breeze, is thanks to [TERASOLUNA's GitHub profile](https://terasolunaorg.github.io/guideline/1.0.1.RELEASE/en/Overview/SpringMVCOverview.html).
+
+![Spring MVC Architecture](https://terasolunaorg.github.io/guideline/1.0.1.RELEASE/en/_images/RequestLifecycle.png)
+
+TERASOLUNA also provided the following information regarding the numbering of the diagram, and thus the work flow of the back-end and processing of HTTP requests:
+
+1. `DispatcherServlet` receives the request.
+2. `DispatcherServlet` dispatches the task of selecting an appropriate controller to `HandlerMapping`. `HandlerMapping` selects the controller which is mapped to the incoming request URL and returns the (`selected Handler`) and Controller to `DispatcherServlet`.
+3. `DispatcherServlet` dispatches the task of executing of business logic of `Controller` to `HandlerAdapter`.
+4. `HandlerAdapter` calls the business logic process of `Controller`.
+5. `Controller` executes the business logic, sets the processing result in `Model` and returns the logical name of view to `HandlerAdapter`.
+6. `DispatcherServlet` dispatches the task of resolving the `View` corresponding to the View name to `ViewResolver`. `ViewResolver` returns the View mapped to View name.
+7. `DispatcherServlet` dispatches the rendering process to returned `View`.
+8. `View` renders `Model` data and returns the response.
+
+## Database Architecture
+
+The following diagram represents the database schema we used to achieve the data storing and processing for the Fair Breeze application.
+
+![Database Schema](https://i.imgur.com/SfvrmVJ.png)
+
+One will immediately notice that some of the fields on a few of the tables contain a (stretch) qualifier. This is intended to indicate that as of the current moment, these features have not been implemented and the fields in the table do not correspond to any real data, and are simply set to null for all entries.
